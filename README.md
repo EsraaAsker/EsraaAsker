@@ -24,6 +24,7 @@ I am pursuing an M.Sc. in Computer Engineering, with research focused on AIoT-en
 
 ## Selected projects
 
+- **[AI Document Intelligence](https://github.com/EsraaAsker/ai-document-intelligence)** — OCR-first invoice extraction for Arabic and English documents: PaddleOCR with a Tesseract fallback, a review and correction screen, a FastAPI `/extract` endpoint, Excel and JSON export, and a pytest suite run in CI.
 - **[AI Quality Inspection](https://github.com/EsraaAsker/ai-quality-inspection)** — CPU-compatible PatchCore-style anomaly detection for MVTec AD `metal_nut`, with validation-only threshold selection, defect heatmaps, a FastAPI endpoint, and a Streamlit inspection app. The audited run reports image AUROC **0.950** and pixel AUROC **0.905**.
 - **[KneE-PAD Multimodal ML](https://github.com/EsraaAsker/knee-pad-multimodal-ml)** — CNN–Transformer workflows combining wearable EMG and IMU signals for exercise recognition and quality assessment.
 - **[Time-Series Leakage Audit](https://github.com/EsraaAsker/time-series-leakage-audit)** — evaluation checks for overlapping-window leakage, train-only preprocessing, and validation/test separation.
@@ -31,6 +32,11 @@ I am pursuing an M.Sc. in Computer Engineering, with research focused on AIoT-en
 - **[Cross-Dataset Generalization](https://github.com/EsraaAsker/cross-dataset-generalization)** — dataset compatibility and generalization workflows involving KneE-PAD, GAITEX, and PHYTHMO.
 - **[Rehabilitation ML Results Dashboard](https://github.com/EsraaAsker/rehabilitation-ml-dashboard)** — Streamlit dashboard for comparing model results and confusion matrices.
 - **[OIBSIP Data Science Portfolio](https://github.com/EsraaAsker/OIBSIP)** — five applied projects covering EDA, classification, regression, and NLP.
+
+## Other engineering work
+
+- **[Graduation Project: Virtual Science Lab](https://github.com/EsraaAsker/GraduationProject)** — a virtual school science lab: an Adobe XD design system for student and teacher modes, and a React + TypeScript app where a student runs a chemistry experiment step by step, with each step validated by drag and drop.
+- **[LinkedIn Clone (Flutter)](https://github.com/EsraaAsker/linkedinAPP)** — a LinkedIn-style mobile app in Flutter: feed, notifications, chat list and conversation view, built as coursework.
 
 ## Tools
 
