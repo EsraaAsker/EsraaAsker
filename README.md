@@ -35,7 +35,7 @@ I am pursuing an M.Sc. in Computer Engineering, with research focused on AIoT-en
 
 ## Other engineering work
 
-- **[Graduation Project: Virtual Science Lab](https://github.com/EsraaAsker/GraduationProject)** — a virtual school science lab: an Adobe XD design system for student and teacher modes, and a React + TypeScript app where a student runs a chemistry experiment step by step, with each step validated by drag and drop.
+- **[Graduation Project: Virtual Chemistry Laboratory](https://github.com/EsraaAsker/GraduationProject)** — a web platform where a teacher builds a chemistry experiment (apparatus, chemicals, equation, ordered steps, conclusion) and a student runs it in the browser, with each drag-and-drop step checked before the next one unlocks. The Adobe XD design and the React student app are public; the full platform and the written report are available on request.
 - **[LinkedIn Clone (Flutter)](https://github.com/EsraaAsker/linkedinAPP)** — a LinkedIn-style mobile app in Flutter: feed, notifications, chat list and conversation view, built as coursework.
 
 ## Tools
